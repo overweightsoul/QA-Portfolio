@@ -35,6 +35,10 @@ My QA portfolio with practical software testing exercises and projects.
 
 **Note:** BUG-001 is an unconfirmed potential bug and requires further verification.
 
+## Postman
+
+- [JSONPlaceholder API Tests](Postman/JSONPlaceholder-API-Tests.md)
+
 ## About
 
 This repository contains my practical exercises and projects as I learn software testing and develop my QA skills.
