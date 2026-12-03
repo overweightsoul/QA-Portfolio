@@ -39,6 +39,10 @@ My QA portfolio with practical software testing exercises and projects.
 
 - [JSONPlaceholder API Tests](Postman/JSONPlaceholder-API-Tests.md)
 
+## SQL
+
+- [SQL Practice](SQL/SQL-Practice.md)
+
 ## About
 
 This repository contains my practical exercises and projects as I learn software testing and develop my QA skills.
